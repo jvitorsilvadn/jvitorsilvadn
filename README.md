@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo João Vitor, tenho 22 anos e sou estudante de Ciência de Dados na UFC. Sou um desenvolvedor iniciante, apaixonado por tecnologia e totalmente entusiasta da programação. Sempre que posso, estou explorando novos projetos, aprendendo linguagens e me desafiando a entender o que tem por trás das telas. Estou em busca de crescer na área, trocar experiências e me conectar com pessoas que também vivem esse mundo tech!
+Sou João Vitor, estudante de Ciência de Dados na Universidade Federal do Ceará (UFC), com interesse em inteligência artificial, automação, análise e tratamento de dados. Gosto de explorar projetos, aprender novas tecnologias e entender como transformar dados em soluções úteis. Estou sempre buscando ampliar meus conhecimentos, compartilhar experiências e me conectar com pessoas da comunidade tech.
 <div> 
 
   <a href="https://instagram.com/_jvitorsilva0" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
