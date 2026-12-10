@@ -100,7 +100,7 @@ Me chamo João Vitor, tenho 22 anos e sou estudante de Ciência de Dados na UFC.
     align="left"
     alt="Estatísticas do GitHub"
     height="140"
-    src="https://github-stats-extended.vercel.app/api?username=jvitorsilvadn&show_icons=false&theme=merko&rank_icon=github&ring_color=ffffff&commits_year=2026"
+    src="https://github-stats-extended.vercel.app/api?username=jvitorsilvadn&show_icons=true&theme=dark&commits_year=2026&rank_icon=github"
   />
 
   <img
