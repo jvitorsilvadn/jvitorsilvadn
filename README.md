@@ -96,23 +96,20 @@ Me chamo João Vitor, tenho 22 anos e sou estudante de Ciência de Dados na UFC.
 ### 📊 Estatísticas
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="140" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=jvitorsilvadn&show_icons=false&theme=merko&rank_icon=github&ring_color=#fff" 
+  <img
+    align="left"
+    alt="Estatísticas do GitHub"
+    height="140"
+    src="https://github-stats-extended.vercel.app/api?username=jvitorsilvadn&show_icons=false&theme=merko&rank_icon=github&ring_color=ffffff&commits_year=2026"
   />
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      style="padding-right: 10px;" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=jvitorsilvadn&theme=merko&layout=compact&custom_title=Tecnologias&size_weight=0&count_weight=5" 
+  <img
+    align="left"
+    alt="Tecnologias mais usadas"
+    height="140"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=jvitorsilvadn&theme=merko&layout=compact&custom_title=Tecnologias&size_weight=0&count_weight=1"
   />
-
 </p>
-
 
 
 <picture align="center">
